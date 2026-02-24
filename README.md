@@ -6,6 +6,9 @@ This project analyzes the Netflix dataset to uncover insights about content tren
 and global distribution. It combines data cleaning, exploratory data analysis (EDA), feature engineering,
 and machine learning to understand patterns and build predictive insights.
 
+Dataset:
+Dataset link :- https://drive.google.com/file/d/1D6WhkFHl0ZCFFzdLTtf4xLEP7JcQhrwH/view?usp=sharing
+
 **Data Cleaning & Preprocessing**
 
 Checked dataset structure (df.info(), df.shape)
