@@ -1,6 +1,6 @@
-**Netflix Data Analysis & Machine Learning Project**
+# **Netflix Data Analysis & Machine Learning Project**
 
-**Project Overview**
+## **Project Overview**
 
 This project analyzes the Netflix dataset to uncover insights about content trends, genres, ratings, 
 and global distribution. It combines data cleaning, exploratory data analysis (EDA), feature engineering,
@@ -9,7 +9,7 @@ and machine learning to understand patterns and build predictive insights.
 Dataset:
 Dataset link :- https://drive.google.com/file/d/1D6WhkFHl0ZCFFzdLTtf4xLEP7JcQhrwH/view?usp=sharing
 
-**Data Cleaning & Preprocessing**
+## **Data Cleaning & Preprocessing**
 
 Checked dataset structure (df.info(), df.shape)
 Verified missing values
@@ -20,27 +20,27 @@ Converted categorical data types for efficiency
 Extracted duration (numeric minutes)
 Created genre count feature
 
-** Exploratory Data Analysis (EDA)**
+## ** Exploratory Data Analysis (EDA)**
 
 The following insights were explored:
 
- **Content Distribution**
+ ## **Content Distribution**
 
 Movies vs TV Shows distribution
 
-📈 **Growth Over Time**
+## **Growth Over Time**
 
 Content added over the years
 
-🌍 **Country Analysis**
+## 🌍 **Country Analysis**
 
 Top countries producing Netflix content
 
-🎭 **Genre Analysis**
+## 🎭 **Genre Analysis**
 
 Most common genres on Netflix
 
-⭐ **Rating Distribution**
+## ⭐ **Rating Distribution**
 
 Content ratings breakdown
 
@@ -48,6 +48,6 @@ Content ratings breakdown
 
 Distribution of movie lengths
 
-🎥 **Top Directors**
+## 🎥 **Top Directors**
 
 Directors with most titles
